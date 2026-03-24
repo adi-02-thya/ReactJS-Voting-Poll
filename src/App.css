@@ -1,0 +1,93 @@
+
+.Candidature{
+  display: flex;
+  justify-content: center;
+}
+.box .name{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+  color: black;
+  text-align: center;  
+  word-break: break-word;
+}
+.box{
+  height: 300px;
+  width: 200px;
+  padding: 10px;
+  margin: 20px;
+  border-color: black;
+  border-width: 2px;
+  border-style: solid;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  animation: fade-in ease 0.5s;
+}
+.img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.App{
+  background-color:blanchedalmond;
+  margin: 0;
+  min-height: 100vh;
+}
+.votebtn{
+  background-color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+  width: 100px;
+  height: 50px;
+  margin: 10px;
+  color: white;
+  background-color: red;
+
+}
+
+.polllist{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.polllist .progresscontainer{
+  display: flex;
+  flex-direction: column;
+}
+
+.polllist .progresscontainer .names{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+  color: black;
+  align-self: flex-start;
+  margin-inline: 10px;
+}
+
+.polllist .progresscontainer  .progress{
+  width: 500px;
+  height: 20px;
+  background-color:dimgrey;
+  border-color:red;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 5px;
+  margin: 10px;
+  position: relative;
+}
+.polllist .progresscontainer .progress .progressfill{
+  margin: 1px;
+  background-color: red;
+  border-radius: 5px;
+}
+
+.progress span{
+  position: absolute;
+  font-size : 13px;
+  transform: translateY(-50%);
+  top: 50%;
+  left: 10px;
+  color: white;
+  font-weight: bold;
+}
