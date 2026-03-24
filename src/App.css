@@ -1,7 +1,14 @@
 
+.App{
+  width: 100%;
+  background-color:blanchedalmond;
+  min-height: 100vh;
+}
+
 .Candidature{
   display: flex;
   justify-content: center;
+  overflow-y: auto;
 }
 .box .name{
   font-family: 'Courier New', Courier, monospace;
@@ -23,17 +30,85 @@
   flex-direction: column;
   animation: fade-in ease 0.5s;
 }
+.Candidature .addbtn{
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  border: 3px solid white;
+  color: white;
+  position:relative;
+  margin-left: 30px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color:darkgray;
+}
+.addbtn p{
+  font-size: 50px;
+  margin: 0;
+}
+
+.modal{
+  position: fixed;
+  background-color: rgb(0, 0, 0, 0.5);
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  
+}
+.modal .popup{
+  background-color: white;
+  height: 400px;
+  width: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.modal .popup .closebtn{
+  right: 10px;
+  top: 10px;
+  position: fixed;
+}
+
+.modal .popup p{
+  margin-top: 15%;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 40px;
+}
+
+.modal .popup .nameinput{
+  margin-top: 15%;
+  width: 200px;
+  height: 30px;
+  font-size: 20px;
+  border-color: red;
+}
+
+.modal .popup .fileinput{
+  margin-top: 10%;
+}
+
+.modal .popup .submitbtn{
+  margin-top: 20%;
+  background-color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+  width: 100px;
+  height: 50px;
+  color: white;
+  background-color: red;
+
+}
+
 .img {
   width: 150px;
   height: 200px;
   object-fit: cover;
 }
 
-.App{
-  background-color:blanchedalmond;
-  margin: 0;
-  min-height: 100vh;
-}
 .votebtn{
   background-color: rgb(255, 255, 255);
   border: none;
@@ -43,7 +118,6 @@
   margin: 10px;
   color: white;
   background-color: red;
-
 }
 
 .polllist{
